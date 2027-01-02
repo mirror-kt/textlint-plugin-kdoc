@@ -28,8 +28,8 @@ importers:
         specifier: ^15.5.0
         version: 15.8.0
       '@textlint/ast-tester':
-        specifier: ^15.5.0
-        version: 15.8.0
+        specifier: ^16.0.0
+        version: 16.2.7
       '@textlint/types':
         specifier: ^15.5.0
         version: 15.8.0
@@ -477,8 +477,11 @@ packages:
   '@textlint/ast-node-types@15.8.0':
     resolution: {integrity: sha512-5CiH9COYmovWmExQgs7763DzX6Gy9zjkjJ7JxCC95wyTcjwQn/8poNF6fv3qzRlmx8CRRde8DHr9FcgAAiPzgw==}
 
-  '@textlint/ast-tester@15.8.0':
-    resolution: {integrity: sha512-EoNPm/Xpv59BYQimlUcEsD8iHWVLMiyA/U66ATQCiZQTrvS93C67q3V630fhCJWeSuSR660BGadHGX1jv+IeTg==}
+  '@textlint/ast-node-types@16.2.7':
+    resolution: {integrity: sha512-jaFuv672MP4EF3ookomn/veXezryfVEhj1gie058BFJ6XFZMi4crcHIESCkOojvG9JPyn2zZvulkHM6+0Ne38g==}
+
+  '@textlint/ast-tester@16.2.7':
+    resolution: {integrity: sha512-gD2gPBohQauF3MoJn1v+SU2TTaJF2xhwUCSatGuTYK0tA0GgRaMJDgMKMFLHw6d90k+MQUNKkse4xRSfce7Gaw==}
 
   '@textlint/types@15.8.0':
     resolution: {integrity: sha512-Anhc6y5736YIsvqae0U6k0YmB2M/QVHkEeOv2aydAn/WIkdI69dCOiDbe3/+RagS3qstFTSFWJzNRA2lUjv19w==}
@@ -1278,9 +1281,11 @@ snapshots:
 
   '@textlint/ast-node-types@15.8.0': {}
 
-  '@textlint/ast-tester@15.8.0':
+  '@textlint/ast-node-types@16.2.7': {}
+
+  '@textlint/ast-tester@16.2.7':
     dependencies:
-      '@textlint/ast-node-types': 15.8.0
+      '@textlint/ast-node-types': 16.2.7
       debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
